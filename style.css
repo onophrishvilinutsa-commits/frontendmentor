@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background-color: #f2eae2;
+    font-family: "Montserrat", sans-serif;
+}
+
+.card {
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card__content {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card__category {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #6c7289;
+}
+
+.card__title {
+    font-family: "Fraunces", serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: #1c232b;
+}
+
+.card__description {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.65;
+    color: #6c7289;
+}
+
+.card__prices {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card__price-current {
+    font-family: "Fraunces", serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #3c8067;
+}
+
+.card__price-old {
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: line-through;
+    color: #6c7289;
+}
+
+.card__button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3c8067;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.card__button:hover {
+    background-color: #1a4031;
+}
+
+@media (max-width: 600px) {
+    .card {
+        grid-template-columns: 1fr;
+        max-width: 343px;
+    }
+
+    .card__image img {
+        height: 240px;
+    }
+
+    .card__content {
+        padding: 24px;
+        gap: 16px;
+    }
+}
